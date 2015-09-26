@@ -1,6 +1,9 @@
 # Recomended IDE
 
-[Atom](https://atom.io/)
+**[Atom](https://atom.io/)**
+> Make sure to start Atom from the command line with `atom PATH`.
+
+> Example: Open atom in current directory: `atom .`
 
 ### Plugins:
 * linter `apm install linter`
